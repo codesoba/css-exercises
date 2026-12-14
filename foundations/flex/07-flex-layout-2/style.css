@@ -44,3 +44,16 @@ body {
   flex-shrink: 0;
   padding: 16px;
 }
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 48px;
+  gap: 16px;
+  flex: 1;
+}
+
+.card {
+  flex: 1 1 300px;   /* grandit, rétrécit, base 300px */
+  padding: 16px;
+}
